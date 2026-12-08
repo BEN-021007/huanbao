@@ -214,7 +214,7 @@
     function openModal() {
       const groups = [
         { title: '环保-车型', items: fields.slice(0, 3) },
-        { title: '飞碟-车型int', items: fields.slice(3, 6) }
+        { title: '飞碟-车型init', items: fields.slice(3, 6) }
       ];
       $('modalBody').innerHTML = groups.map(g =>
         `<div class="modal-group-wrap"><div class="group-title">${g.title}</div><div class="modal-group">${g.items.map(([k, label]) =>
